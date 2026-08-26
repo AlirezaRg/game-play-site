@@ -155,8 +155,7 @@ export const Hero = () => {
             </h1>
 
             <p className="font-robert-regular mb-5 max-w-64 text-blue-100">
-              Enter the Metagame Layer <br />
-              Unleash the Play Economy
+              build by AlirezaRg
             </p>
 
             <Button
